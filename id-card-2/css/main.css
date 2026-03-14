@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.id-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 3rem;
+}
+.front-part {
+    width: 100%;
+    max-width: 400px;
+    height: 540px;
+    position: relative;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin: 0 auto;
+    justify-content: center;
+    padding: 24px 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    min-height: 300px;
+    position: relative;
+}
+.logo-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #016f06;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0% 94%, 0 85%);
+    z-index: -1;
+    border-radius: 16px;
+}
+.logo-container .hexagon-logo {
+    width: 60px;
+}
+.logo-container .hexagon-logo img {
+    width: 100%;
+    height: 100%;
+}
+.logo-container .logo-content {
+    position: relative;
+}
+.logo-container .logo-content h1 {
+    font-size: 22px;
+    margin: 0;
+    color: #ecf7e6;
+}
+.logo-container .logo-content p {
+    color: #c9d68b;
+    margin: 0;
+}
+.border-shape {
+    position: absolute;
+    top: 136px;
+    left: 0px;
+}
+.border-shape img {
+    max-width: 100%;
+}
+.shape {
+    position: absolute;
+    bottom: 0;
+}
+.border-img {
+    position: absolute;
+    top: 135px;
+    left: 50%;
+    transform: translateX(-48%);
+    width: 160px;
+    height: 160px;
+}
+.border-img img {
+    border: 5px solid #f2f2f2;
+    background: #015a06;
+    border-radius: 10px;
+    max-width: 160px;
+}
+.content {
+    background-color: white;
+    margin-top: 24px;
+}
+.content .teacher-title h2 {
+    margin: 0;
+    color: #016f06;
+    text-transform: uppercase;
+    text-align: center;
+}
+.content .teacher-title h2 span {
+    color: #000;
+}
+.content .teacher-title p {
+    margin: 0;
+    color: #000;
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 18px;
+}
+.content .teacher-content ul {
+    margin: 24px auto;
+    max-width: 76%;
+    list-style-type: none;
+}
+.content .teacher-content ul li {
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+}
+.content .teacher-content ul li span{
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+}
+.content .teacher-content ul li span:first-child {
+    color: #016f06;
+}
+.content .teacher-content ul li span:last-child {
+    font-weight: 600;
+}
+.content .teacher-content h3 {
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+    font-style: italic;
+}
+/* Back Part */
+.back-part {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    height: 540px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.back-part-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 2rem;
+}
+.logo-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+}
+.logo-back img {
+    max-width: 60px;
+}
+.logo-back h3{
+    margin: 0;
+    color: #016f06;
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 22px;
+}
+.logo-back p {
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+}
+
+.terms h4{
+    margin: 0 0 10px 0;
+    color: #09ac11;
+    font-weight: 700;
+    font-size: 16px;
+}
+.terms ul {
+    list-style-type: disc;
+    padding-left: 1rem;
+}
+.terms ul li {
+    margin-bottom: 5px;
+    color: #000;
+    font-weight: 400;
+    font-size: 14px;
+}
+.terms ul li::marker {
+    color: #09ac11;
+}
+.signature {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.signature p {
+    color: #000;
+    font-weight: 600;
+    font-size: 16px;
+}
+.issue-date {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    padding: 1rem;
+    position: relative;
+}
+.issue-date::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 175px;
+    background-color: #1f6f00;
+    clip-path: polygon(100% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 84%);
+    border-radius: 16px 0 16px 16px;
+}
+.issue-date p {
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-style: italic;
+}
+.issue-date img {
+    position: absolute;
+    bottom: 27px;
+    left: 0;
+    max-width: 100%;
+}
+

@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.id-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 3rem;
+}
+.front-part {
+    width: 100%;
+    max-width: 300px;
+    height: 475px;
+    position: relative;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 auto;
+    padding: 16px 0 0 0;
+}
+
+.logo-container .hexagon-logo {
+    width: 40px;
+}
+.logo-container .hexagon-logo img {
+    width: 100%;
+    height: 100%;
+}
+.logo-container .logo-content {
+    position: relative;
+}
+.logo-container .logo-content h1 {
+    font-size: 20px;
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+.border-img {
+    text-align: center;
+    position: relative;
+    margin-top: 16px;
+    width: 130px;
+    height: 130px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.border-img img {
+    border: 5px solid #f2f2f2;
+    background: linear-gradient(0deg, #99d4df, #ffffff);
+    border-radius: 10px;
+    max-width: 130px;
+}
+
+.content {
+    margin-top: 10px;
+}
+.content .teacher-title h2 {
+    margin: 0;
+    color: #000;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+.content .teacher-title h2 span {
+    color: #4196a0;
+}
+.content .teacher-title p {
+    margin: 0;
+    color: #949494;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+.content .teacher-content ul {
+    margin: 24px auto;
+    max-width: 76%;
+    list-style-type: none;
+}
+.content .teacher-content ul li {
+     margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 70px repeat(auto-fill, 20px);
+    gap: 0px;
+    color: #949494;
+    font-weight: 600;
+}
+.content .teacher-content ul li span{
+    font-size: 16px;
+}
+
+.content .teacher-content h3 {
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+    font-style: italic;
+} 
+/* Back Part */
+.back-part {
+    background: #fff;
+    width: 100%;
+    max-width: 300px;
+    height: 475px;
+    position: relative;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    background-image: url("/img/back.png");
+    background-size: cover;
+    background-position: center;
+}
+.back-part-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 2rem;
+}
+.logo-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+.logo-back img {
+    max-width: 40px;
+    margin-bottom: 8px;
+}
+.logo-back h3 {
+    color: #4196a0;
+    font-size: 16px;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+.logo-back p {
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+}
+
+.terms h4 {
+    margin: 0 0 10px 0;
+    color: #09ac11;
+    font-weight: 700;
+    font-size: 16px;
+}
+.terms ul {
+    list-style-type: disc;
+}
+.terms ul li {
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    color: red;
+}
+.terms ul li::marker {
+    color: red;
+}
+.signature {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.signature p {
+    color: #000;
+    font-weight: 600;
+    font-size: 16px;
+}
+.issue-date {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: translate(-5%, -115%);
+    font-size: 14px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.issue-date p {
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-weight: 600;
+}
+.yana-it {
+    position: absolute;
+    bottom: -5px;
+    right: -5px;
+    width: 100px;
+    height: auto;
+}
+.yana-it img {
+    max-width: 80px;
+}
+

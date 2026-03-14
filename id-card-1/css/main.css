@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.id-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 1rem;
+}
+.front-part {
+    background: #7b65a2;
+    width: 100%;
+    max-width: 436px;
+    height: 600px;
+    border-radius: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+}
+.parents-title {
+    color: #fff;
+    font-size: 46px;
+    text-transform: uppercase;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    writing-mode: vertical-rl;
+    transform: translateY(-50%) rotate(180deg);
+    margin: 0;
+    padding: 0 12px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.wavy-shape {
+    position: relative;
+    top: 0;
+    left: 33px;
+    height: 100%;
+}
+.content {
+    background: linear-gradient(90deg, #ffffff 0%, #ffffff 40%, #ffffff 100%);
+    width: 100%;
+    height: 100%;
+}
+.logo-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    gap: 10px;
+    position: relative;
+    margin-top: 16px;
+}
+.logo-section img {
+    width: 80px;
+    height: 80px;
+}
+.logo-details h2 {
+    color: #e53f18;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+.logo-details h3 {
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: bold;
+    color: #283229;
+    margin: 0;
+}
+.photo-section {
+    width: 100%;
+    max-width: 185px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.photo-section img {
+    border: 3px solid #283229;
+    background: #67598e;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.photo-section span {
+    writing-mode: vertical-rl;
+    transform: translateY(0) rotate(180deg);
+    color: #ffbc09;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.student-name {
+    text-transform: capitalize;
+    font-size: 28px;
+    font-weight: bold;
+    color: #283229;
+    margin: 0 0 0.5rem 0;
+    text-align: center;
+}
+ul.details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+ul.details li {
+    color: #ffbc09;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+    text-align: center;
+}
+ul.details li small {
+    text-transform: capitalize;
+    font-weight: bold;
+}
+.signature {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+    flex-direction: column;
+}
+.signature img {
+    width: 100px;
+    max-width: 80px;
+    height: auto;
+}
+.signature h5 {
+    color: #ffbc09;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+    text-align: center;
+}
+/* Back Part */
+.back-part {
+    background: #fff;
+    width: 100%;
+    max-width: 436px;
+    height: 600px;
+    border-radius: 0;
+    position: relative;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.wavy-back {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+}
+.back-content {
+    padding: 20px 0px 20px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    max-width: 300px;
+}
+.back-title {
+    border-bottom: 2px double #283229;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+}
+.rules {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    font-size: 14px;
+    color: #283229;
+}
+.rules li {
+    margin-bottom: 5px;
+}
+.notes {
+    margin: 0;
+    padding: 0;
+    color: #283229;
+    font-weight: bold;
+    font-size: 16px;
+}
+.address {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    font-size: 14px;
+    color: #283229;
+}
